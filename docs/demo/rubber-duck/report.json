@@ -1,0 +1,60 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/rubber-duck.jpg",
+  "mode": "inflate",
+  "why": "organic outline (symmetry 0.59, fill 0.62): inflate",
+  "finish": "satin",
+  "cutout": {
+    "method": "plain-background",
+    "background_rgb": [
+      232,
+      235,
+      240
+    ],
+    "tolerance": 18.0,
+    "border_spread": 0.0
+  },
+  "analysis": {
+    "object_px": [
+      1033,
+      622
+    ],
+    "axis_x": 511.0,
+    "fill": 0.622,
+    "symmetry": 0.587,
+    "single_span": 0.942,
+    "graphic": 0.713,
+    "edge_ratio": 0.89,
+    "corner_round": 0.124,
+    "aspect": 0.602
+  },
+  "size_cm": {
+    "height": 10.0,
+    "width": 16.6
+  },
+  "viewer": {
+    "yaw_limit": 28,
+    "pitch_limit": 10,
+    "preset": "studio"
+  },
+  "triangles": 30540,
+  "vertices": 15272,
+  "texture": {
+    "size": [
+      1024,
+      512
+    ],
+    "format": "image/jpeg"
+  },
+  "glb_bytes": 708964,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [],
+  "seconds": 0.71,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/rubber-duck   # render it, check it, make the poster"
+}

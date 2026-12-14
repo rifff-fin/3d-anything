@@ -1,0 +1,55 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/pop-logo.png",
+  "mode": "extrude",
+  "why": "flat colours (100% of pixels in 12 tones): artwork, so extrude it",
+  "finish": "gloss",
+  "cutout": {
+    "method": "alpha-channel"
+  },
+  "analysis": {
+    "object_px": [
+      1180,
+      522
+    ],
+    "axis_x": 625.5,
+    "fill": 0.47,
+    "symmetry": 0.487,
+    "single_span": 0.188,
+    "graphic": 1.0,
+    "edge_ratio": 1.155,
+    "corner_round": 0.098,
+    "aspect": 0.442
+  },
+  "size_cm": {
+    "height": 20.0,
+    "width": 45.2
+  },
+  "viewer": {
+    "yaw_limit": 38,
+    "pitch_limit": 14,
+    "preset": "night"
+  },
+  "triangles": 31340,
+  "vertices": 15674,
+  "texture": {
+    "size": [
+      1024,
+      512
+    ],
+    "format": "image/png"
+  },
+  "glb_bytes": 754192,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [
+    "Real size unknown: assumed 20 cm tall. Pass --height-cm for true AR scale."
+  ],
+  "seconds": 0.71,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/pop-logo   # render it, check it, make the poster"
+}

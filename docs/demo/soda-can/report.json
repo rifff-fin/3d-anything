@@ -1,0 +1,60 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/soda-can.jpg",
+  "mode": "lathe",
+  "why": "box-shaped outline but shaded like a cylinder: lathe",
+  "finish": "gloss",
+  "cutout": {
+    "method": "plain-background",
+    "background_rgb": [
+      236,
+      235,
+      231
+    ],
+    "tolerance": 18.0,
+    "border_spread": 0.0
+  },
+  "analysis": {
+    "object_px": [
+      524,
+      1217
+    ],
+    "axis_x": 301.5,
+    "fill": 0.985,
+    "symmetry": 0.999,
+    "single_span": 0.993,
+    "graphic": 0.476,
+    "edge_ratio": 0.411,
+    "corner_round": 0.791,
+    "aspect": 2.323
+  },
+  "size_cm": {
+    "height": 12.2,
+    "width": 5.3
+  },
+  "viewer": {
+    "yaw_limit": 40,
+    "pitch_limit": 12,
+    "preset": "studio"
+  },
+  "triangles": 28800,
+  "vertices": 14896,
+  "texture": {
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "image/jpeg"
+  },
+  "glb_bytes": 750748,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [],
+  "seconds": 0.63,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/soda-can   # render it, check it, make the poster"
+}

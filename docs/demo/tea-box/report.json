@@ -1,0 +1,60 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/tea-box.jpg",
+  "mode": "slab",
+  "why": "fills 100% of its box: flat-fronted, so slab",
+  "finish": "satin",
+  "cutout": {
+    "method": "plain-background",
+    "background_rgb": [
+      250,
+      250,
+      248
+    ],
+    "tolerance": 18.0,
+    "border_spread": 0.0
+  },
+  "analysis": {
+    "object_px": [
+      760,
+      1000
+    ],
+    "axis_x": 413.5,
+    "fill": 1.0,
+    "symmetry": 1.0,
+    "single_span": 1.0,
+    "graphic": 0.94,
+    "edge_ratio": 1.001,
+    "corner_round": 1.0,
+    "aspect": 1.316
+  },
+  "size_cm": {
+    "height": 16.0,
+    "width": 12.2
+  },
+  "viewer": {
+    "yaw_limit": 32,
+    "pitch_limit": 12,
+    "preset": "studio"
+  },
+  "triangles": 13916,
+  "vertices": 7880,
+  "texture": {
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "image/png"
+  },
+  "glb_bytes": 604864,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [],
+  "seconds": 0.71,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/tea-box   # render it, check it, make the poster"
+}

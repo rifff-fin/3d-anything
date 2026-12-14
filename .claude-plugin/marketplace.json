@@ -1,0 +1,21 @@
+{
+  "name": "3d-anything",
+  "description": "Turn one photo into a real 3D model (GLB) and a drop-in web viewer.",
+  "owner": {
+    "name": "Abdullah Al Rifat",
+    "url": "https://github.com/rifff-fin"
+  },
+  "plugins": [
+    {
+      "name": "3d-anything",
+      "source": "./",
+      "description": "One photo in, a real 3D model out: products, packaging, logos and illustrations become a GLB plus an interactive 3D viewer. No 3D model, no API key, no GPU.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://rifff-fin.github.io/3d-anything/",
+      "repository": "https://github.com/rifff-fin/3d-anything",
+      "category": "design",
+      "keywords": ["3d", "glb", "gltf", "three.js", "product", "e-commerce", "shopify", "logo", "image-to-3d", "web"]
+    }
+  ]
+}

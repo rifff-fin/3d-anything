@@ -1,0 +1,53 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/donut.png",
+  "mode": "inflate",
+  "why": "organic outline (symmetry 1.00, fill 0.70): inflate",
+  "finish": "satin",
+  "cutout": {
+    "method": "alpha-channel"
+  },
+  "analysis": {
+    "object_px": [
+      879,
+      879
+    ],
+    "axis_x": 469.0,
+    "fill": 0.696,
+    "symmetry": 1.0,
+    "single_span": 0.658,
+    "graphic": 0.688,
+    "edge_ratio": 0.791,
+    "corner_round": 0.246,
+    "aspect": 1.0
+  },
+  "size_cm": {
+    "height": 9.0,
+    "width": 9.0
+  },
+  "viewer": {
+    "yaw_limit": 28,
+    "pitch_limit": 10,
+    "preset": "warm"
+  },
+  "triangles": 56468,
+  "vertices": 28234,
+  "texture": {
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "image/jpeg"
+  },
+  "glb_bytes": 1315940,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [],
+  "seconds": 0.86,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/donut   # render it, check it, make the poster"
+}

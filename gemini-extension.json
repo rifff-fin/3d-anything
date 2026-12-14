@@ -1,0 +1,5 @@
+{
+  "name": "3d-anything",
+  "version": "1.0.0",
+  "description": "Turn one photo into a real 3D model (GLB) and a drop-in web viewer. No 3D model, no API key, no GPU."
+}

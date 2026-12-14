@@ -1,0 +1,53 @@
+{
+  "tool": "3d-anything 1.0.0",
+  "input": "/home/claude/3d-anything/tests/samples/serum-bottle.png",
+  "mode": "lathe",
+  "why": "mirror-symmetric (1.00) with a clean profile: turned on a lathe",
+  "finish": "gloss",
+  "cutout": {
+    "method": "alpha-channel"
+  },
+  "analysis": {
+    "object_px": [
+      424,
+      1162
+    ],
+    "axis_x": 250.5,
+    "fill": 0.76,
+    "symmetry": 1.0,
+    "single_span": 1.0,
+    "graphic": 0.576,
+    "edge_ratio": 0.717,
+    "corner_round": 0.194,
+    "aspect": 2.741
+  },
+  "size_cm": {
+    "height": 12.0,
+    "width": 4.4
+  },
+  "viewer": {
+    "yaw_limit": 180,
+    "pitch_limit": 12,
+    "preset": "studio"
+  },
+  "triangles": 28800,
+  "vertices": 14896,
+  "texture": {
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "image/jpeg"
+  },
+  "glb_bytes": 739568,
+  "files": [
+    "cutout.png",
+    "index.html",
+    "model.glb",
+    "poster.png",
+    "product-3d.js"
+  ],
+  "warnings": [],
+  "seconds": 0.95,
+  "next": "python3 /home/claude/3d-anything/skills/3d-anything/scripts/shoot.py /home/claude/3d-anything/docs/demo/serum-bottle   # render it, check it, make the poster"
+}

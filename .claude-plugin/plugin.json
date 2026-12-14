@@ -1,0 +1,14 @@
+{
+  "name": "3d-anything",
+  "displayName": "3d-anything",
+  "version": "1.0.0",
+  "description": "Turn one photo into a real 3D model (GLB) and an interactive web viewer: bottles, cans, boxes, logos, stickers, food, toys. Runs offline with Python; checks its own work in a headless browser.",
+  "author": {
+    "name": "Abdullah Al Rifat",
+    "url": "https://abdullahalrifat.me"
+  },
+  "homepage": "https://rifff-fin.github.io/3d-anything/",
+  "repository": "https://github.com/rifff-fin/3d-anything",
+  "license": "MIT",
+  "keywords": ["3d", "glb", "gltf", "three.js", "image-to-3d", "product-page", "e-commerce", "shopify", "3d-logo", "ar"]
+}

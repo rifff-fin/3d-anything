@@ -1,0 +1,68 @@
+{
+  "serum-bottle": {
+    "mode": "lathe",
+    "seconds": 0.95,
+    "raw_kb": 722,
+    "web_kb": 78,
+    "triangles": 28800,
+    "size_cm": {
+      "height": 12.0,
+      "width": 4.4
+    }
+  },
+  "soda-can": {
+    "mode": "lathe",
+    "seconds": 0.63,
+    "raw_kb": 733,
+    "web_kb": 88,
+    "triangles": 28800,
+    "size_cm": {
+      "height": 12.2,
+      "width": 5.3
+    }
+  },
+  "tea-box": {
+    "mode": "slab",
+    "seconds": 0.71,
+    "raw_kb": 591,
+    "web_kb": 28,
+    "triangles": 13916,
+    "size_cm": {
+      "height": 16.0,
+      "width": 12.2
+    }
+  },
+  "pop-logo": {
+    "mode": "extrude",
+    "seconds": 0.71,
+    "raw_kb": 737,
+    "web_kb": 66,
+    "triangles": 31340,
+    "size_cm": {
+      "height": 20.0,
+      "width": 45.2
+    }
+  },
+  "donut": {
+    "mode": "inflate",
+    "seconds": 0.86,
+    "raw_kb": 1285,
+    "web_kb": 243,
+    "triangles": 56468,
+    "size_cm": {
+      "height": 9.0,
+      "width": 9.0
+    }
+  },
+  "rubber-duck": {
+    "mode": "inflate",
+    "seconds": 0.71,
+    "raw_kb": 692,
+    "web_kb": 98,
+    "triangles": 30540,
+    "size_cm": {
+      "height": 10.0,
+      "width": 16.6
+    }
+  }
+}
